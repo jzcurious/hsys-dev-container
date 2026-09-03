@@ -29,11 +29,24 @@
     },
     "vscode": {
       "extensions": [
-        "nvidia.nsight-vscode-edition",
+        "llvm-vs-code-extensions.vscode-clangd",
+        "nvidia.nsight-vscode-edition"
       ],
       "settings": {
+        "C_Cpp.intelliSenseEngine": "disabled",
+        "clangd.path": "/usr/bin/clangd",
+        "clangd.arguments": [
+          "--background-index",
+          "--clang-tidy",
+          "--query-driver=/usr/bin/clang++",
+          "--header-insertion=iwyu"
+        ],
         "editor.formatOnSave": true,
-      },
-    },
+        "files.associations": {
+          "*.cu": "cuda-cpp",
+          "*.cuh": "cuda-cpp"
+        }
+      }
+    }
   },
 }
