@@ -30,6 +30,8 @@
     "vscode": {
       "extensions": [
         "nvidia.nsight-vscode-edition",
+        "llvm-vs-code-extensions.vscode-clangd",
+        "ms-vscode.cmake-tools",
       ],
       "settings": {
         "editor.formatOnSave": true,
